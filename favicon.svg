@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect width="100" height="100" fill="#fff"/>
+<polygon points="0,0 74,0 0,74" fill="#d23a2e"/>
+<polygon points="100,26 100,100 26,100" fill="#4a2c85"/>
+<text x="50" y="59" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="29" letter-spacing="1" fill="#0d1b2a" transform="rotate(-45 50 50)">MEEP</text>
+<rect x="2" y="2" width="96" height="96" fill="none" stroke="#0d1b2a" stroke-width="4"/>
+</svg>
