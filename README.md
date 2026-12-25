@@ -1,10 +1,39 @@
-# MEEP: Marine Engineering Enterprises Pvt. Ltd.
+<div align="center">
 
-Website for a Kolkata ship repair company with more than 25 years in the trade. It shows what the company repairs (cargo cranes, engines, decks, pipes, motors, windlass and winch, refrigeration), who runs it, and how to reach the team at any hour.
+<img src="docs/banner.png" alt="Marine Engineering Enterprises Pvt. Ltd." width="100%" />
 
-**Live site:** https://marine-engineering.vercel.app
+<br/>
 
-![MEEP logo](favicon-192.png)
+[![Live site](https://img.shields.io/badge/Live%20site-marine--engineering.vercel.app-d23a2e?style=for-the-badge&logo=vercel&logoColor=white)](https://marine-engineering.vercel.app)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+**A fast, editable website for a Kolkata ship repair company with more than 25 years in the trade.**
+
+</div>
+
+---
+
+## Preview
+
+<div align="center">
+
+<img src="docs/hero.jpg" alt="Home page" width="760" />
+
+<br/><br/>
+
+<img src="docs/services.jpg" alt="Services section" width="500" />&nbsp;&nbsp;
+<img src="docs/mobile.jpg" alt="Phone view" width="210" />
+
+<br/><br/>
+
+<img src="docs/coverage.jpg" alt="Coverage across India" width="760" />
+
+</div>
+
+The site shows what the company repairs (cargo cranes, engines, decks, pipes, motors, windlass and winch, refrigeration), who runs it, and how to reach the team at any hour.
 
 ## What it does
 
